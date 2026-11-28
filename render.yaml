@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: white-furri-portfolio
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: LAVALINK_URL
+        sync: false
+      - key: LAVALINK_PASSWORD
+        sync: false

@@ -1,1 +1,2 @@
-# portfolio-v2
+# Portfolio
+Edit public/config.js to change branding, social links, Discord invite, project links, biography and public Lavalink connection details. Only publish a password there if it is intentionally public. For live Lavalink v4 status, set LAVALINK_URL (HTTP or HTTPS base URL, not websocket URL) and LAVALINK_PASSWORD as server environment variables. The status API never returns the server password. Run npm start and open http://localhost:3000. Upload the extracted files to GitHub and create a Render Node web service using npm install and npm start, or use render.yaml as a Blueprint. Missing links and node settings are intentionally unconfigured. No external dependencies.
