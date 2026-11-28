@@ -1,0 +1,12 @@
+{
+  "name": "white-furri-portfolio",
+  "version": "7.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "build": "node generate.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: white-furri-portfolio
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: LAVALINK_URL
+        value: http://ashburn5.kerit.in:9011
+      - key: LAVALINK_PASSWORD
+        sync: false
